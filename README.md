@@ -15,7 +15,7 @@ Open `index.html` or, for best video/caption behavior, open the folder in VS Cod
 Official instructions: https://docs.github.com/en/pages/quickstart
 
 ## Instructor setup
-- Set your LMS submission instructions and due dates (the site deliberately does not invent dates).
+- Projects are generally due the week after they are assigned; set the exact LMS deadlines to match the course calendar.
 - Class 1–2: meme; 3–4: static ad campaign; 5–6: AI-assisted commercial; 7–8: final reel. The second day of each week continues the same graded project.
 - Preview AI tool availability before Class 5. Free credits and eligibility vary; do not require paid credits. The assignment includes an equal-credit non-AI fallback.
 - Class 6: optionally prepare two short approved PS5 captures of the same scene at different encoding settings; use the local upload controls. The supplied synthetic test clips work immediately without gameplay. Class 7: supply approved gameplay or use the synthetic clips for the practice edit. Do not place copyrighted gameplay, private voice chat or student files in a public repo unless authorized.
