@@ -1,0 +1,605 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - link "YouTube Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - button "Skip navigation" [ref=e19] [cursor=pointer]
+      - generic [ref=e23]:
+        - search [ref=e24]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - combobox "Search" [ref=e29]: Adobe Photoshop Generative Fill official tutorial
+              - button "Clear search query" [ref=e31] [cursor=pointer]
+            - button "Search" [ref=e36] [cursor=pointer]
+        - generic [ref=e39]:
+          - button "Search with your voice" [ref=e41] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e46]:
+        - button "Settings" [ref=e51] [cursor=pointer]
+        - link "Sign in" [ref=e55] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fresults%253Fsearch_query%253DAdobe%252BPhotoshop%252BGenerative%252BFill%252Bofficial%252Btutorial&hl=en&ec=65620
+  - navigation [ref=e59]:
+    - generic [ref=e60]:
+      - link "Home" [ref=e62] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e66] [cursor=pointer]:
+        - /url: /shorts/
+      - link "Subscriptions" [ref=e70] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "You" [ref=e74] [cursor=pointer]:
+        - /url: /feed/you
+  - main [ref=e78]:
+    - generic [ref=e79]:
+      - generic [ref=e81]:
+        - tablist [ref=e86]:
+          - tab "All" [selected] [ref=e89] [cursor=pointer]
+          - tab "Unwatched" [ref=e94] [cursor=pointer]
+          - tab "Videos" [ref=e99] [cursor=pointer]
+          - tab "Recently uploaded" [ref=e104] [cursor=pointer]
+          - tab "Live" [ref=e109] [cursor=pointer]
+        - generic [ref=e113]:
+          - button "Search filters" [ref=e115] [cursor=pointer]:
+            - generic: Filters
+          - tooltip "tooltip"
+      - generic [ref=e122]:
+        - generic [ref=e124]:
+          - generic [ref=e126]:
+            - link [aria-hidden] [ref=e128] [cursor=pointer]:
+              - /url: /watch?v=SB60EQG2HyE&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+              - img [ref=e133]:
+                - generic [aria-hidden] [ref=e134]: 21:48
+              - generic: Now playing
+            - generic [ref=e135] [cursor=pointer]:
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - heading [level=3] [ref=e138]:
+                    - link "Photoshop Generative Fill - Your Ultimate Guide To AI 21 minutes" [ref=e139]:
+                      - /url: /watch?v=SB60EQG2HyE&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: Photoshop Generative Fill - Your Ultimate Guide To AI
+                  - button "Action menu" [ref=e143]
+                - generic [ref=e147]:
+                  - generic [ref=e148]: 102K
+                  - generic [ref=e149]: •1y ago
+              - generic [ref=e150]:
+                - link "Go to channel Brendan Williams" [ref=e151]:
+                  - /url: /@BrendanWilliamsTutorials
+                - generic [ref=e153]:
+                  - link "Brendan Williams" [ref=e157]:
+                    - /url: /@BrendanWilliamsTutorials
+                  - img "Verified" [ref=e162]
+              - generic [ref=e164]:
+                - generic [ref=e165]: Master Photoshop's AI Generative Fill tool with this ultimate guide! *GET THE FREE LESSON PDF here* ...
+                - tooltip "tooltip"
+          - generic [ref=e167]:
+            - link [aria-hidden] [ref=e169] [cursor=pointer]:
+              - /url: /watch?v=i8qJarChUwE&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+              - img [ref=e174]:
+                - generic [aria-hidden] [ref=e175]: 3:33
+              - generic: Now playing
+            - generic [ref=e176] [cursor=pointer]:
+              - generic [ref=e177]:
+                - generic [ref=e178]:
+                  - heading [level=3] [ref=e179]:
+                    - link "How To Use Generative Fill In Photoshop 3 minutes, 33 seconds" [ref=e180]:
+                      - /url: /watch?v=i8qJarChUwE&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: How To Use Generative Fill In Photoshop
+                  - button "Action menu" [ref=e184]
+                - generic [ref=e188]:
+                  - generic [ref=e189]: "751"
+                  - generic [ref=e190]: •3w ago
+              - generic [ref=e191]:
+                - link "Go to channel Creator Fix" [ref=e192]:
+                  - /url: /@CreatorFix
+                - link "Creator Fix" [ref=e198]:
+                  - /url: /@CreatorFix
+              - generic [ref=e199]:
+                - generic [ref=e200]: In this Photoshop tutorial you will learn how to use Generative Fill to add or remove objects from images. If you have any ...
+                - tooltip "tooltip"
+              - img "Closed captions" [ref=e205]:
+                - generic [aria-hidden] [ref=e206]: CC
+          - generic [ref=e208]:
+            - link [aria-hidden] [ref=e210] [cursor=pointer]:
+              - /url: /watch?v=JX7kr4PE7n4&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbNIHCQmoCAGHKiGM7w%3D%3D
+              - img [ref=e215]:
+                - generic [aria-hidden] [ref=e216]: 1:53
+              - generic: Now playing
+            - generic [ref=e217] [cursor=pointer]:
+              - generic [ref=e218]:
+                - generic [ref=e219]:
+                  - heading [level=3] [ref=e220]:
+                    - link "How To Easily Use Generative Expand In Photoshop 1 minute, 53 seconds" [ref=e221]:
+                      - /url: /watch?v=JX7kr4PE7n4&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbNIHCQmoCAGHKiGM7w%3D%3D
+                      - text: How To Easily Use Generative Expand In Photoshop
+                  - button "Action menu" [ref=e225]
+                - generic [ref=e229]:
+                  - generic [ref=e230]: 6.9K
+                  - generic [ref=e231]: •4mo ago
+              - generic [ref=e232]:
+                - link "Go to channel Creator Fix" [ref=e233]:
+                  - /url: /@CreatorFix
+                - link "Creator Fix" [ref=e239]:
+                  - /url: /@CreatorFix
+              - generic [ref=e240]:
+                - generic [ref=e241]: Learn how to generative expand an image in Photoshop. This beginner friendly Photoshop tutorial shows how to use Generative ...
+                - tooltip "tooltip"
+              - img "Closed captions" [ref=e246]:
+                - generic [aria-hidden] [ref=e247]: CC
+          - generic [ref=e249]:
+            - link [aria-hidden] [ref=e251] [cursor=pointer]:
+              - /url: /watch?v=Sp6K3qpVFO0&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+              - img [ref=e256]:
+                - generic [aria-hidden] [ref=e257]: 5:31
+              - generic: Now playing
+            - generic [ref=e258] [cursor=pointer]:
+              - generic [ref=e259]:
+                - generic [ref=e260]:
+                  - heading [level=3] [ref=e261]:
+                    - link "Introduction to Generative Fill | Adobe Photoshop 5 minutes, 31 seconds" [ref=e262]:
+                      - /url: /watch?v=Sp6K3qpVFO0&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: Introduction to Generative Fill | Adobe Photoshop
+                  - button "Action menu" [ref=e266]
+                - generic [ref=e270]:
+                  - generic [ref=e271]: 1.9M
+                  - generic [ref=e272]: •3y ago
+              - generic [ref=e273]:
+                - link "Go to channel Adobe Photoshop" [ref=e274]:
+                  - /url: /@Photoshop
+                - generic [ref=e276]:
+                  - link "Adobe Photoshop" [ref=e280]:
+                    - /url: /@Photoshop
+                  - img "Verified" [ref=e285]
+              - generic [ref=e287]:
+                - generic [ref=e288]: Learn the basics of Generative Fill that is now integrated into the Beta version of Adobe Photoshop. This technology allows you to ...
+                - tooltip "tooltip"
+              - generic [ref=e291]:
+                - generic [ref=e292]:
+                  - generic [ref=e293]: Summary
+                  - button "Russell Preston Brown demonstrates a step-by-step process for using generative AI to modify a photograph in Photoshop. Learn how to add elements like a classic car, a reflection pool, and custom sky details, culminating in expanding the image canvas to create a panorama." [ref=e296]
+                  - text: ·
+                - button "More" [ref=e301]
+          - generic [ref=e306]:
+            - link [aria-hidden] [ref=e308] [cursor=pointer]:
+              - /url: /watch?v=Ot_h4s1mXas&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e310] [cursor=pointer]:
+              - generic [ref=e311]:
+                - generic [ref=e312]:
+                  - heading [level=3] [ref=e313]:
+                    - link "How Pros Retouch and Composite with Generative Fill | Adobe Photoshop 8 minutes, 30 seconds" [ref=e314]:
+                      - /url: /watch?v=Ot_h4s1mXas&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: How Pros Retouch and Composite with Generative Fill | Adobe Photoshop
+                  - button "Action menu" [ref=e318]
+                - generic [ref=e322]:
+                  - generic [ref=e323]: 9.6K
+                  - generic [ref=e324]: •4mo ago
+              - generic [ref=e325]:
+                - link "Go to channel Adobe Photoshop" [ref=e326]:
+                  - /url: /@Photoshop
+                - generic [ref=e328]:
+                  - link "Adobe Photoshop" [ref=e332]:
+                    - /url: /@Photoshop
+                  - img "Verified" [ref=e337]
+              - generic [ref=e339]:
+                - generic [ref=e340]: Use pro techniques with AI-assisted workflows to refine edges, match lighting, and make subjects belong into any scene.
+                - tooltip "tooltip"
+              - img "Closed captions" [ref=e345]:
+                - generic [aria-hidden] [ref=e346]: CC
+              - generic [ref=e349]:
+                - generic [ref=e350]:
+                  - generic [ref=e353]: 4 chapters
+                  - button "Retouch faster with Generative Fill without sacrificing professional quality | Think like an art director, not just an editor - hair, clothing | Use AI selectively for clean, natural results - skin | For composites, fill in what’s missing then use Harmonize to bring it all together" [ref=e355]
+                - button "More" [ref=e360]
+          - generic [ref=e365]:
+            - link [aria-hidden] [ref=e367] [cursor=pointer]:
+              - /url: /watch?v=4IWXTyj7H8Q&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e369] [cursor=pointer]:
+              - generic [ref=e370]:
+                - generic [ref=e371]:
+                  - heading [level=3] [ref=e372]:
+                    - link "How To Use Generative AI Features In Photoshop (2026 Easy Guide) 2 minutes, 42 seconds" [ref=e373]:
+                      - /url: /watch?v=4IWXTyj7H8Q&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: How To Use Generative AI Features In Photoshop (2026 Easy Guide)
+                  - button "Action menu" [ref=e377]
+                - generic [ref=e381]:
+                  - generic [ref=e382]: 4.6K
+                  - generic [ref=e383]: •8mo ago
+              - generic [ref=e384]:
+                - link "Go to channel Super Serious Guides" [ref=e385]:
+                  - /url: /@SuperSeriousGuides
+                - link "Super Serious Guides" [ref=e390]:
+                  - /url: /@SuperSeriousGuides
+              - generic [ref=e391]:
+                - generic [ref=e392]: "#photoshop #adobephotoshop #aitools Timestamps: 0:00 Intro 0:21 Open Image & Make Selection 0:43 Using Generative Fill ..."
+                - tooltip "tooltip"
+              - generic [ref=e395]:
+                - generic [ref=e396]:
+                  - generic [ref=e399]: 7 chapters
+                  - button "Intro | Open Image & Make Selection | Using Generative Fill | Removing Objects with AI | Using Generative Expand | Text to Image Feature | Pro Tips for Better Results" [ref=e401]
+                - button "More" [ref=e406]
+          - generic [ref=e411]:
+            - link [aria-hidden] [ref=e413] [cursor=pointer]:
+              - /url: /watch?v=BE162Jo1zeQ&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e415] [cursor=pointer]:
+              - generic [ref=e416]:
+                - generic [ref=e417]:
+                  - heading [level=3] [ref=e418]:
+                    - link "33 Ways to use Photoshop Generative Fill AI 7 minutes" [ref=e419]:
+                      - /url: /watch?v=BE162Jo1zeQ&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: 33 Ways to use Photoshop Generative Fill AI
+                  - button "Action menu" [ref=e423]
+                - generic [ref=e427]:
+                  - generic [ref=e428]: 275K
+                  - generic [ref=e429]: •3y ago
+              - generic [ref=e430]:
+                - link "Go to channel Wade McMaster - Creator Impact" [ref=e431]:
+                  - /url: /@WadeMcMaster
+                - link "Wade McMaster - Creator Impact" [ref=e436]:
+                  - /url: /@WadeMcMaster
+              - generic [ref=e437]:
+                - generic [ref=e438]: I share 33 Quick ways to use Photoshop Generative Fill AI to create amazing imagery and edit your photos with Firefly's Ai Image ...
+                - tooltip "tooltip"
+              - generic [ref=e441]:
+                - generic [ref=e442]:
+                  - generic [ref=e443]: Summary
+                  - button "Wade McMaster explores advanced techniques for editing faces, changing clothing, and manipulating backgrounds in Photoshop using AI. Learn to refine selection edges for better blending and blend text into environments for realistic effects." [ref=e446]
+                  - text: ·
+                - button "More" [ref=e451]
+        - generic [ref=e458]:
+          - link [aria-hidden] [ref=e460] [cursor=pointer]:
+            - /url: /shorts/_kBGY3irhTA
+          - generic [ref=e462] [cursor=pointer]:
+            - generic [ref=e463]:
+              - generic [ref=e464]:
+                - heading [level=3] [ref=e465]:
+                  - 'link "Generative Fill - New Update in Adobe Photoshop 2024 #photoshoptutorial by DucThang Ds 4,319,225 views 2y ago 28 seconds - play Short" [ref=e466]':
+                    - /url: /shorts/_kBGY3irhTA
+                    - text: "Generative Fill - New Update in Adobe Photoshop 2024 #photoshoptutorial"
+                - button "Action menu" [ref=e470]
+              - generic [ref=e474]:
+                - generic [ref=e475]: 4.3M
+                - generic [ref=e476]: •2y ago
+            - generic [ref=e477]:
+              - link "Go to channel DucThang Ds" [ref=e478]:
+                - /url: /@DucThangDs1998
+              - generic [ref=e479]:
+                - link "DucThang Ds" [ref=e483]:
+                  - /url: /@DucThangDs1998
+                - img "Verified" [ref=e488]
+        - generic [ref=e491]:
+          - generic [ref=e493]:
+            - link [aria-hidden] [ref=e495] [cursor=pointer]:
+              - /url: /shorts/eAktnzFX7BQ
+            - generic [ref=e497] [cursor=pointer]:
+              - generic [ref=e498]:
+                - generic [ref=e499]:
+                  - heading [level=3] [ref=e500]:
+                    - link "How to use Photoshop Generative Fill for object removal, background replacement & image expansion. by Adobe Asia Pacific 242,201 views 2y ago 1 minute - play Short" [ref=e501]:
+                      - /url: /shorts/eAktnzFX7BQ
+                      - text: How to use Photoshop Generative Fill for object removal, background replacement & image expansion.
+                  - button "Action menu" [ref=e505]
+                - generic [ref=e509]:
+                  - generic [ref=e510]: 242K
+                  - generic [ref=e511]: •2y ago
+              - generic [ref=e512]:
+                - link "Go to channel Adobe Asia Pacific" [ref=e513]:
+                  - /url: /@AdobeAsiaPacific
+                - link "Adobe Asia Pacific" [ref=e518]:
+                  - /url: /@AdobeAsiaPacific
+              - generic [ref=e519]:
+                - generic [ref=e520]: "Subscribe to our channel ⇒ https://bit.ly/3IuryXO ❖︎ #photoshoptutorial #generativefill #generativeai #changebackground."
+                - tooltip "tooltip"
+          - generic [ref=e522]:
+            - link [aria-hidden] [ref=e524] [cursor=pointer]:
+              - /url: /watch?v=eOjpVrtTqFY&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e526] [cursor=pointer]:
+              - generic [ref=e527]:
+                - generic [ref=e528]:
+                  - heading [level=3] [ref=e529]:
+                    - link "Save Time with Photoshop Generative Fill | Adobe Photoshop 4 minutes, 58 seconds" [ref=e530]:
+                      - /url: /watch?v=eOjpVrtTqFY&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: Save Time with Photoshop Generative Fill | Adobe Photoshop
+                  - button "Action menu" [ref=e534]
+                - generic [ref=e538]:
+                  - generic [ref=e539]: 5.4K
+                  - generic [ref=e540]: •1y ago
+              - generic [ref=e541]:
+                - link "Go to channel Adobe Photoshop" [ref=e542]:
+                  - /url: /@Photoshop
+                - generic [ref=e543]:
+                  - link "Adobe Photoshop" [ref=e547]:
+                    - /url: /@Photoshop
+                  - img "Verified" [ref=e552]
+              - generic [ref=e554]:
+                - generic [ref=e555]: From concepting creative ideas to making complex edits and refinements, learn how Generative Fill can help you save time while ...
+                - tooltip "tooltip"
+              - img "Closed captions" [ref=e560]:
+                - generic [aria-hidden] [ref=e561]: CC
+              - generic [ref=e564]:
+                - generic [ref=e565]:
+                  - generic [ref=e568]: 5 chapters
+                  - 'button "Intro: Create images from text prompts | Select the area to fill effectively | Use Generative Fill and apply prompting tips | Pro tips to refine and adjust added objects | Your generative layer is nondestructive" [ref=e570]'
+                - button "More" [ref=e575]
+          - generic [ref=e580]:
+            - link [aria-hidden] [ref=e582] [cursor=pointer]:
+              - /url: /shorts/0KoXVkAHdYg
+            - generic [ref=e584] [cursor=pointer]:
+              - generic [ref=e585]:
+                - generic [ref=e586]:
+                  - heading [level=3] [ref=e587]:
+                    - link "how to extend image in photoshop Short Tips and Tricks by Smart Graphics 543,384 views 1y ago 24 seconds - play Short" [ref=e588]:
+                      - /url: /shorts/0KoXVkAHdYg
+                      - text: how to extend image in photoshop Short Tips and Tricks
+                  - button "Action menu" [ref=e592]
+                - generic [ref=e596]:
+                  - generic [ref=e597]: 543K
+                  - generic [ref=e598]: •1y ago
+              - generic [ref=e599]:
+                - link "Go to channel Smart Graphics" [ref=e600]:
+                  - /url: /@SmartGraphic
+                - generic [ref=e601]:
+                  - link "Smart Graphics" [ref=e605]:
+                    - /url: /@SmartGraphic
+                  - img "Verified" [ref=e610]
+              - generic [ref=e612]:
+                - generic [ref=e613]: "My favorite AI ALL-IN-ONE tool: https://www.dzine.ai/?via=smart • AI for Designers and Photographers: ..."
+                - tooltip "tooltip"
+          - generic [ref=e615]:
+            - link [aria-hidden] [ref=e617] [cursor=pointer]:
+              - /url: /watch?v=KYPQRqBYgWI&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e619] [cursor=pointer]:
+              - generic [ref=e620]:
+                - generic [ref=e621]:
+                  - heading [level=3] [ref=e622]:
+                    - 'link "Photoshop 2026 Generative Fill: Latest Ai Updates 4 minutes, 47 seconds" [ref=e623]':
+                      - /url: /watch?v=KYPQRqBYgWI&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: "Photoshop 2026 Generative Fill: Latest Ai Updates"
+                  - button "Action menu" [ref=e627]
+                - generic [ref=e631]:
+                  - generic [ref=e632]: 7.9K
+                  - generic [ref=e633]: •1y ago
+              - generic [ref=e634]:
+                - link "Go to channel Design from Nick" [ref=e635]:
+                  - /url: /@designfromnick
+                - link "Design from Nick" [ref=e640]:
+                  - /url: /@designfromnick
+              - generic [ref=e641]:
+                - generic [ref=e642]: Build stunning websites with Framer https://framer.link/7MrN7n9 Free Website Templates https://framer.link/582HH8m — In the ...
+                - tooltip "tooltip"
+              - generic [ref=e644]:
+                - img "4K" [ref=e647]:
+                  - generic [aria-hidden] [ref=e648]: 4K
+                - img "Closed captions" [ref=e651]:
+                  - generic [aria-hidden] [ref=e652]: CC
+              - generic [ref=e655]:
+                - generic [ref=e656]:
+                  - generic [ref=e659]: 7 chapters
+                  - button "Intro | Edit Clothes | Art Styles | Photo Editing | Generate New Images | Creating Reference Images | 3D Text Effects" [ref=e661]
+                - button "More" [ref=e666]
+          - generic [ref=e671]:
+            - link [aria-hidden] [ref=e673] [cursor=pointer]:
+              - /url: /shorts/mMfZNMi4p9A
+            - generic [ref=e675] [cursor=pointer]:
+              - generic [ref=e676]:
+                - generic [ref=e677]:
+                  - heading [level=3] [ref=e678]:
+                    - link "Photo Editing Tips in Photoshop 2025 with Generative Fill Integrated with Nano Banana - Part 01 by DucThang Ds 155,789 views 1y ago 28 seconds - play Short" [ref=e679]:
+                      - /url: /shorts/mMfZNMi4p9A
+                      - text: Photo Editing Tips in Photoshop 2025 with Generative Fill Integrated with Nano Banana - Part 01
+                  - button "Action menu" [ref=e683]
+                - generic [ref=e687]:
+                  - generic [ref=e688]: 155K
+                  - generic [ref=e689]: •1y ago
+              - generic [ref=e690]:
+                - link "Go to channel DucThang Ds" [ref=e691]:
+                  - /url: /@DucThangDs1998
+                - generic [ref=e692]:
+                  - link "DucThang Ds" [ref=e696]:
+                    - /url: /@DucThangDs1998
+                  - img "Verified" [ref=e701]
+          - generic [ref=e704]:
+            - link [aria-hidden] [ref=e706] [cursor=pointer]:
+              - /url: /watch?v=O1PgSiEdQAg&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e708] [cursor=pointer]:
+              - generic [ref=e709]:
+                - generic [ref=e710]:
+                  - heading [level=3] [ref=e711]:
+                    - link "The Ultimate Guide to Generative Credits in Photoshop & Lightroom 21 minutes" [ref=e712]:
+                      - /url: /watch?v=O1PgSiEdQAg&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: The Ultimate Guide to Generative Credits in Photoshop & Lightroom
+                  - button "Action menu" [ref=e716]
+                - generic [ref=e720]:
+                  - generic [ref=e721]: 28K
+                  - generic [ref=e722]: •10mo ago
+              - generic [ref=e723]:
+                - link "Go to channel PHLEARN" [ref=e724]:
+                  - /url: /@phlearn
+                - generic [ref=e725]:
+                  - link "PHLEARN" [ref=e729]:
+                    - /url: /@phlearn
+                  - img "Verified" [ref=e734]
+              - generic [ref=e736]:
+                - generic [ref=e737]: "Download the PDF guide and sample PSD for this tutorial (free with a PHLEARN account): ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e742]:
+                - generic [aria-hidden] [ref=e743]: 4K
+              - generic [ref=e746]:
+                - generic [ref=e747]:
+                  - generic [ref=e750]: 10 chapters
+                  - button "AI Credits in Photoshop Explained | Selections and Masks That Cost Nothing | Camera Raw and Lightroom AI Masks | Lens Blur Using Zero Credits | Generative Expand and Credit Costs | Removing Objects With Generative Fill | Comparing the Remove Tool Settings | Adding Objects With Generative Fill | Comparing Partner AI Model Costs | Checking Your Generative Credit Balance" [ref=e752]
+                - button "More" [ref=e757]
+          - generic [ref=e762]:
+            - link [aria-hidden] [ref=e764] [cursor=pointer]:
+              - /url: /watch?v=_tnIPTLnrVc&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e766] [cursor=pointer]:
+              - generic [ref=e767]:
+                - generic [ref=e768]:
+                  - heading [level=3] [ref=e769]:
+                    - link "How to Use Generative Fill With Reference Image (Photoshop Tutorial) 1 minute, 49 seconds" [ref=e770]:
+                      - /url: /watch?v=_tnIPTLnrVc&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: How to Use Generative Fill With Reference Image (Photoshop Tutorial)
+                  - button "Action menu" [ref=e774]
+                - generic [ref=e778]:
+                  - generic [ref=e779]: 5.4K
+                  - generic [ref=e780]: •9mo ago
+              - generic [ref=e781]:
+                - link "Go to channel Creative Society" [ref=e782]:
+                  - /url: /@crtvsociety
+                - link "Creative Society" [ref=e787]:
+                  - /url: /@crtvsociety
+              - generic [ref=e788]:
+                - generic [ref=e789]: Photoshop's Generative Fill just got an upgrade; you can now guide it with a reference image to get results that actually match ...
+                - tooltip "tooltip"
+              - img "4K" [ref=e794]:
+                - generic [aria-hidden] [ref=e795]: 4K
+              - generic [ref=e798]:
+                - generic [ref=e799]:
+                  - generic [ref=e802]: 4 chapters
+                  - button "Intro | How to Use Generative Fill With Reference Image | Second Example | Outro" [ref=e804]
+                - button "More" [ref=e809]
+          - generic [ref=e814]:
+            - link [aria-hidden] [ref=e816] [cursor=pointer]:
+              - /url: /watch?v=i5eJqST6MiI&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e818] [cursor=pointer]:
+              - generic [ref=e819]:
+                - generic [ref=e820]:
+                  - heading [level=3] [ref=e821]:
+                    - link "Expand Any Photo with AI Generative Expand in Photoshop 8 minutes, 45 seconds" [ref=e822]:
+                      - /url: /watch?v=i5eJqST6MiI&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: Expand Any Photo with AI Generative Expand in Photoshop
+                  - button "Action menu" [ref=e826]
+                - generic [ref=e830]:
+                  - generic [ref=e831]: 136K
+                  - generic [ref=e832]: •3y ago
+              - generic [ref=e833]:
+                - link "Go to channel PHLEARN" [ref=e834]:
+                  - /url: /@phlearn
+                - generic [ref=e835]:
+                  - link "PHLEARN" [ref=e839]:
+                    - /url: /@phlearn
+                  - img "Verified" [ref=e844]
+              - generic [ref=e846]:
+                - generic [ref=e847]: "Download the 4 sample images, 3 PSDs and PDF guide for this tutorial (free with a PHLEARN account): ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e852]:
+                - generic [aria-hidden] [ref=e853]: 4K
+              - generic [ref=e856]:
+                - generic [ref=e857]:
+                  - generic [ref=e860]: 6 chapters
+                  - button "Intro to Generative Expand | Turning a portrait crop into landscape | Reviewing AI-generated variations | Building a wide banner ad with a logo | Creating a matching vertical banner | Recropping anytime and wrap-up" [ref=e862]
+                - button "More" [ref=e867]
+          - generic [ref=e872]:
+            - link [aria-hidden] [ref=e874] [cursor=pointer]:
+              - /url: /watch?v=lpUhDw8JAjQ&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e876] [cursor=pointer]:
+              - generic [ref=e877]:
+                - generic [ref=e878]:
+                  - heading [level=3] [ref=e879]:
+                    - link "Photoshop Ai Generative Fill Tutorial! - Complete Guide 12 minutes, 49 seconds" [ref=e880]:
+                      - /url: /watch?v=lpUhDw8JAjQ&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: Photoshop Ai Generative Fill Tutorial! - Complete Guide
+                  - button "Action menu" [ref=e884]
+                - generic [ref=e888]:
+                  - generic [ref=e889]: 93K
+                  - generic [ref=e890]: •2y ago
+              - generic [ref=e891]:
+                - link "Go to channel Tao Prompts" [ref=e892]:
+                  - /url: /@taoprompts
+                - generic [ref=e893]:
+                  - link "Tao Prompts" [ref=e897]:
+                    - /url: /@taoprompts
+                  - img "Verified" [ref=e902]
+              - generic [ref=e904]:
+                - generic [ref=e905]: Here's a complete tutorial for using Photoshops new Ai Features including generative fill, inpainting, creating mockups, ...
+                - tooltip "tooltip"
+              - img "Closed captions" [ref=e910]:
+                - generic [aria-hidden] [ref=e911]: CC
+              - generic [ref=e914]:
+                - generic [ref=e915]:
+                  - generic [ref=e918]: 10 chapters
+                  - button "Photoshop Generative Ai | Generative Expand | Creating Mockups | Ai Object Removal | Generating Ai Backgrounds | Inpainting, Faces | Adobe Firefly Text-to-Image | Using Reference Images | Adjustment Brush | Ai Lens Blur" [ref=e920]
+                - button "More" [ref=e925]
+          - generic [ref=e930]:
+            - link [aria-hidden] [ref=e932] [cursor=pointer]:
+              - /url: /watch?v=zrDgfm7VJpQ&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e934] [cursor=pointer]:
+              - generic [ref=e935]:
+                - generic [ref=e936]:
+                  - heading [level=3] [ref=e937]:
+                    - link "Extend Image Background in Adobe Photoshop Tutorial for beginners 25 seconds" [ref=e938]:
+                      - /url: /watch?v=zrDgfm7VJpQ&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: Extend Image Background in Adobe Photoshop Tutorial for beginners
+                  - button "Action menu" [ref=e942]
+                - generic [ref=e946]:
+                  - generic [ref=e947]: 162K
+                  - generic [ref=e948]: •1y ago
+              - generic [ref=e949]:
+                - link "Go to channel Smart Graphics" [ref=e950]:
+                  - /url: /@SmartGraphic
+                - generic [ref=e951]:
+                  - link "Smart Graphics" [ref=e955]:
+                    - /url: /@SmartGraphic
+                  - img "Verified" [ref=e960]
+              - generic [ref=e962]:
+                - text: "My favorite AI ALL-IN-ONE tool: https://www.dzine.ai/?via=smart • Image & Video FaceSwap for free: ..."
+                - tooltip "tooltip"
+          - generic [ref=e964]:
+            - link [aria-hidden] [ref=e966] [cursor=pointer]:
+              - /url: /watch?v=XSdXFbpFRK0&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e968] [cursor=pointer]:
+              - generic [ref=e969]:
+                - generic [ref=e970]:
+                  - heading [level=3] [ref=e971]:
+                    - link "How to Use Firefly 5 in Photoshop 17 minutes" [ref=e972]:
+                      - /url: /watch?v=XSdXFbpFRK0&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: How to Use Firefly 5 in Photoshop
+                  - button "Action menu" [ref=e976]
+                - generic [ref=e980]:
+                  - generic [ref=e981]: 25K
+                  - generic [ref=e982]: •5mo ago
+              - generic [ref=e983]:
+                - link "Go to channel PHLEARN" [ref=e984]:
+                  - /url: /@phlearn
+                - generic [ref=e985]:
+                  - link "PHLEARN" [ref=e989]:
+                    - /url: /@phlearn
+                  - img "Verified" [ref=e994]
+              - generic [ref=e996]:
+                - generic [ref=e997]: "Download the sample image, PSD and PDF guide for this tutorial (free with a PHLEARN account): ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e1002]:
+                - generic [aria-hidden] [ref=e1003]: 4K
+              - generic [ref=e1006]:
+                - generic [ref=e1007]:
+                  - generic [ref=e1010]: 10 chapters
+                  - 'button "A Brand New AI Model: Firefly Image 5 | Understanding the New Generative Credits System | Writing a Natural-Language Prompt | Masking the AI Result to Your Subject | Removing Distractions Automatically | Merging Layers for Camera Raw | Adding Grain and a Vignette | Using Point Color to Adjust Background Tones | Brightening the Subject with a Radial Gradient | Adding Grain with a New Adjustment Layer" [ref=e1012]'
+                - button "More" [ref=e1017]
+          - generic [ref=e1022]:
+            - link [aria-hidden] [ref=e1024] [cursor=pointer]:
+              - /url: /watch?v=6zfce_gIfw0&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+            - generic [ref=e1026] [cursor=pointer]:
+              - generic [ref=e1027]:
+                - generic [ref=e1028]:
+                  - heading [level=3] [ref=e1029]:
+                    - link "37 Creative Ways To Use Photoshop AI + Generative Fill 24 minutes" [ref=e1030]:
+                      - /url: /watch?v=6zfce_gIfw0&pp=ygUxQWRvYmUgUGhvdG9zaG9wIEdlbmVyYXRpdmUgRmlsbCBvZmZpY2lhbCB0dXRvcmlhbA%3D%3D
+                      - text: 37 Creative Ways To Use Photoshop AI + Generative Fill
+                  - button "Action menu" [ref=e1034]
+                - generic [ref=e1038]:
+                  - generic [ref=e1039]: 148K
+                  - generic [ref=e1040]: •1y ago
+              - generic [ref=e1041]:
+                - link "Go to channel Brendan Williams" [ref=e1042]:
+                  - /url: /@BrendanWilliamsTutorials
+                - generic [ref=e1043]:
+                  - link "Brendan Williams" [ref=e1047]:
+                    - /url: /@BrendanWilliamsTutorials
+                  - img "Verified" [ref=e1052]
+              - generic [ref=e1054]:
+                - generic [ref=e1055]: "Transform Your Editing In 21 Days: https://link.bwillcreative.com/21dpse-c1q 37 Pro Tips for Using AI in your Photoshop Projects."
+                - tooltip "tooltip"
+              - generic [ref=e1058]:
+                - generic [ref=e1059]:
+                  - generic [ref=e1062]: 24 chapters
+                  - button "AI in photography | Generative reflections | Turning photos into art | AI retouching techniques | Fixing facial hair | Restoring old photos | Fixing flyaways | Removing unwanted people | Neural filter portraiture | Makeup and eye color | Clothing and accessories | AI headshots and haircuts | Background manipulation | Creating custom graphics | Blending images | Creating photo frames | Generating images from scratch | Generative expand | Creative typography | Adding and removing textures | Product mockups | Cleaning distractions | Adding architectural elements | Advanced composition" [ref=e1064]
+                - button "More" [ref=e1069]
